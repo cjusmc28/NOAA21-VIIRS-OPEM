@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "noaa21-opem"
+version = "0.3.1"
+description = "Reproducible NOAA-21 VIIRS archival acquisition and paired delivery-order evaluation"
+requires-python = ">=3.11"
+dependencies = ["simpy>=4.1,<5", "playwright>=1.49,<2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+
+[project.scripts]
+noaa21-study = "noaa21_downloader.cli:main"
+opem = "opem.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["noaa21_downloader*", "opem*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,23 @@
+# All numerical values below are researcher-defined scenario assumptions until
+# replaced by a cited, frozen protocol value. They are not observed JPSS performance.
+[workload]
+queue_depth = 8
+priority_fraction = 0.50
+seed = 21021
+release_time_utc = "2000-01-01T00:00:00+00:00"
+
+[routine]
+transfer_rate_mbps = 150.0
+ground_assembly_seconds = 30.0
+inference_seconds = 2.0
+queue_depth = 1
+ranking_error_probability = 0.10
+seed = 21021
+
+[queued]
+transfer_rate_mbps = 150.0
+ground_assembly_seconds = 30.0
+inference_seconds = 2.0
+queue_depth = 8
+ranking_error_probability = 0.10
+seed = 21021

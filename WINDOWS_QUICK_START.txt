@@ -1,0 +1,37 @@
+NOAA-21 VIIRS DOWNLOADER AND OPEM, WINDOWS QUICK START
+
+1. Extract the ZIP file to a short local folder. Recommended:
+   C:\NOAA21_OPEM
+
+   Avoid deeply nested OneDrive folders. Long Windows paths can corrupt Python
+   package installation and prevent temporary NOAA download files from opening.
+
+2. Open Command Prompt in that folder.
+
+3. Run setup:
+   setup_windows.bat
+
+4. Build the weather-event catalog:
+   run_noaa21.bat --config config.toml events
+
+5. Select the reproducible development and evaluation cases:
+   run_noaa21.bat --config config.toml select
+
+6. After NOAA CLASS prepares an order, double-click run_downloader.bat, or run:
+   run_downloader.bat
+
+   Paste the completed CLASS HTTPS order URL when prompted. The launcher inventories
+   the order, downloads or resumes every file, verifies sizes, and records checksums.
+
+7. Build the OPEM manifest:
+   run_opem.bat manifest --downloader-config config.toml
+
+8. Run the development pilot with controlled workload queues:
+   run_opem.bat simulate --manifest study/development_case_manifest.csv --sample-role development --output study/results/development_paired_results.csv
+
+9. Run the confirmatory cluster-aware analysis:
+    run_opem.bat analyze --repetitions 10000
+
+PowerShell equivalents are Setup-Windows.ps1, Run-Downloader.ps1,
+Invoke-NOAA21.ps1, and Run-OPEM.ps1. The batch files do not require changing
+PowerShell's execution policy and are the recommended starting point.

@@ -1,0 +1,14 @@
+{
+  "model_version": "0.3.1",
+  "config_sha256": "3ad758440cdb6acff0988407cbdc6caffb77480e0e15df1fac32f689aefca5bb",
+  "manifest_sha256": "d3768ba68d50e2997becd3f95de1cb9746171cc99a3192c167f884fd2e8b9d2d",
+  "workload_sha256": "4942e593796383521060a708a7228ef452505b5348f7a00af5a2679b18cc6b0c",
+  "workload_parameters": {
+    "priority_fraction": 0.5,
+    "queue_depth": 8,
+    "release_time_utc": "2000-01-01T00:00:00+00:00",
+    "seed": 21021
+  },
+  "note": "The frozen configuration is byte-identical to the study audit. The public manifest omits local paths and CLASS order URLs. The original locked manifest and original workload digests remain here for provenance.",
+  "public_manifest_sha256": "94eccba37cf8026d57de1aebcb3dca18b638d4c850d29a1794dc32721b1aa555"
+}

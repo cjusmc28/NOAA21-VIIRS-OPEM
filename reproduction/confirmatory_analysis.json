@@ -1,0 +1,13 @@
+{
+  "bootstrap_repetitions": 10000,
+  "bootstrap_two_sided_p": 0.0,
+  "ci_95_lower": -22.885787600333334,
+  "ci_95_upper": -11.596510345083338,
+  "complete_rdr_rate": 1.0,
+  "eligible_cases": 64,
+  "erroneous_demotion_rate": 0.140625,
+  "estimand": "mean AI-guided minus conventional latency, seconds",
+  "independent_clusters": 16,
+  "mean_paired_difference_seconds": -17.158559450000002,
+  "seed": 21021
+}

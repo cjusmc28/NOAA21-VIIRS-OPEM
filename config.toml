@@ -1,0 +1,43 @@
+[study]
+satellite = "j02"
+product = "RVIRS"
+start_date = "2024-01-01"
+end_date = "2025-12-31"
+min_latitude = 29.0
+max_latitude = 37.0
+min_longitude = -94.0
+max_longitude = -84.0
+total_cases = 160
+development_cases = 32
+random_seed = 21021
+event_time_window_hours = 6
+
+[events]
+types = [
+  "Tornado",
+  "Thunderstorm Wind",
+  "Hail",
+  "Flash Flood",
+  "Flood",
+  "Hurricane",
+  "Hurricane (Typhoon)",
+  "Tropical Storm",
+  "High Wind",
+  "Winter Storm",
+  "Ice Storm"
+]
+minimum_hail_inches = 1.0
+minimum_wind_knots = 50.0
+ncei_bulk_base_url = "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/"
+
+[paths]
+cache_directory = "cache"
+output_directory = "output"
+download_directory = "data/rdr"
+
+[download]
+timeout_seconds = 120
+retries = 4
+chunk_megabytes = 4
+user_agent = "NOAA21-VIIRS-RDR-Research-Downloader/0.3.1"
+
